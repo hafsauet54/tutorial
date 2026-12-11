@@ -1,0 +1,12 @@
+h1{
+    text-align:center;
+}
+#main{
+    font-weight: lighter;
+}
+#sec{
+    font-weight:bolder;
+}
+#third{
+    font-weight:300;
+}
