@@ -1,0 +1,15 @@
+*{
+    color:red;
+}
+h2{
+    color:green;
+}
+p{
+    color:blue;
+}
+#mypara{
+    color:black;
+}
+.myclass{
+    color:rgb(218, 5, 62);
+}
