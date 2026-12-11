@@ -1,0 +1,19 @@
+h1{
+    color:chocolate;
+    background-color:lightblue;
+}
+p{
+    color:blue;
+    background-color:lightgreen;
+}
+h2{
+    color:rgb(157, 255, 0);
+    background-color:rgb(255,0,0);
+}
+body{
+    background-color:hsl(120,100%,45%);
+}
+button{
+    color:hex(#0a5d3b)
+    background-color:hsl(111,34%,45%);
+}
