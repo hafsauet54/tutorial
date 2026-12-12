@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image SlideShow</title>
+</head>
+<body>
+    <h2>My Image SlideShow</h2>
+    <img id="slide"
+    src="https://drive.google.com/file/d/1cGR4JUdjQoJtV_00CbnUXmtF8zvTw0N-/view?usp=sharing"
+    width="700"
+    height="250"
+    alt="Slideshow Image">
+   <br><br><br>
+    <button onclick="prepic()">Previous</button>
+    <button onclick="nextpic()">Next</button>
+    <script>
+        let images=["https://drive.google.com/file/d/1cGR4JUdjQoJtV_00CbnUXmtF8zvTw0N-/view?usp=sharing","https://drive.google.com/file/d/1JITy-j2yaTCQrtjQTO4x4yL96JaUI0Dz/view?usp=sharing","https://drive.google.com/file/d/14Z8_oYhZG_L-B1RwzCXBoE1FmmTwlQFf/view?usp=sharing"]
+        let index=0;
+        function nextpic() {
+            index++;
+            if(index>=images.length) {
+                index=0;
+            }
+            document.getElementById("slide").src=images[index];
+        }
+        function prepic() {
+            index--;
+            if(index<0){
+                index=images.length -1;
+            }
+            document.getElementById("slide").src=images[index];
+        }
+            </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+#main{
+     height: 400px;
+    width: 105px;
+    border-radius: 15px;
+    background-color: gray; 
+    padding: 15px;
+}
+#red{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: red;
+}
+#orange{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: orange;
+}
+#green{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: green;
+    margin-bottom: 10px;
+}
